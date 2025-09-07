@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sakthi Selva Deebika M.B — Portfolio</title>
+  <meta name="description" content="Portfolio of Sakthi Selva Deebika M.B — Software Testing Consultant & Web Developer" />
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <!-- Local stylesheet (create styles.css) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="logo">SD</span>
+        <span>Sakthi Selva Deebika</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <!-- Set resume path in script or update href to your PDF -->
+        <a class="btn btn--primary" id="downloadCV" href="assets/Sakthi_Selva_Deebika_Resume.pdf" download>Download CV</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+
+      <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero wrap">
+    <div class="hero__grid">
+      <div>
+        <span class="badge"><span class="dot"></span> Available for  Full-time</span>
+        <h1 id="heroTitle">Hi, I’m <span class="grad">Sakthi Selva Deebika</span></h1>
+        <p class="sub" id="heroSubtitle">Software Testing  • Web Developer • Python</p>
+
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">🚀 View Projects</a>
+          <a href="#contact" class="btn">✉️ Contact Me</a>
+          <a id="mailLink" class="btn" href="mailto:">Email</a>
+          <a id="linkedinLink" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+          <a id="githubLink" class="btn" target="_blank" rel="noopener">GitHub</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat"><b id="statProjects">8+</b><span>Projects</span></div>
+          <div class="stat"><b id="statSkills">10+</b><span>Skills</span></div>
+          <div class="stat"><b id="statAwards">2</b><span>Leadership</span></div>
+        </div>
+      </div>
+
+<div class="hero__card">
+  <img src="assets/profile.jpg" alt="Sakthi Selva Deebika" class="portrait">
+</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="wrap">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="grid" id="projectsGrid"></div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="wrap">
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline" id="experienceTL"></div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="wrap">
+    <h2 class="section-title">Skills</h2>
+    <div class="stack" id="skillsStack"></div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="wrap">
+    <h2 class="section-title">Education</h2>
+    <div class="grid" id="eduGrid"></div>
+  </section>
+
+<!-- Certifications -->
+<section id="certifications" class="wrap">
+  <h2 class="section-title">Certifications</h2>
+  <div class="grid" id="certGrid"></div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="wrap">
+    <h2 class="section-title">Contact</h2>
+    <div class="grid">
+      <form id="contactForm" class="card col-8" onsubmit="return false;">
+        <div class="row">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+        </div>
+        <div class="row">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="row">
+          <label>Message</label>
+          <textarea id="message" rows="5" placeholder="Let’s build something great together"></textarea>
+        </div>
+        <button class="btn btn--primary" id="sendBtn">Send Message</button>
+        <p id="formNote" class="muted"></p>
+      </form>
+
+      <div class="card col-4">
+        <h3>Quick Links</h3>
+        <ul class="links" id="quickLinks"></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Sakthi Selva Deebika — Built with HTML, CSS & JS
+    </div>
+  </footer>
+
+  <!-- Local script (create script.js) -->
+  <script src="script.js"></script>
+
+  <!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-content" id="lightboxImg">
+  <div id="caption"></div>
+</div>
+
+</body>
+</html>
